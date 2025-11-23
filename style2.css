@@ -1,0 +1,11 @@
+html{
+    color: rgb(133, 22, 22);
+    background-attachment: fixed;
+    background-color: blueviolet;
+    padding: 50px 50px 50px 50px ;
+     
+}
+a{
+    background-color: blue;
+    color: aliceblue;
+}
